@@ -1,0 +1,17 @@
+role: 0 OR 1=1
+role: 0 AND 1=0
+role: null
+role: undefined
+role: NaN
+role: ""
+role: " "
+role: guest OR admin
+role: root OR superuser
+role: [0,1,10]
+role: [true,false]
+isAdmin: 0
+isAdmin: 1
+isAdmin: null
+isAdmin: ""
+adminFlag: true
+superuserFlag: true

@@ -1,0 +1,16 @@
+role: true
+role: 1
+role: [admin]
+role: [user, admin]
+role: {$gt: ""}
+role: {$ne: user}
+role: null
+role: undefined
+role: NaN
+role: 0 OR 1=1
+role: ""
+role: " "
+role: false
+permissions: ["*"]
+permissions: ["all"]
+permissions: []

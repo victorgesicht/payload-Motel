@@ -1,0 +1,14 @@
+_role: admin
+__role: admin
+__isAdmin: true
+_is_admin: true
+_superuser: true
+internalRole: admin
+internal_role: admin
+systemRole: root
+system_role: root
+debugRole: superuser
+_debug: true
+hiddenRole: admin
+role_internal: 0
+role_system: 1
